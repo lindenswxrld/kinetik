@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KINETIK — Tools for High-Velocity Output</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,900;1,900&family=Inter:wght@300;400;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #080808;
+  --surface: #121212;
+  --accent: #FF5C00; /* Safety Orange */
+  --text: #FFFFFF;
+  --muted: #888888;
+  --border: #222222;
+}
+
+* { margin:0; padding:0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+/* Mechanical Texture */
+body::after {
+  content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+  opacity: 0.05; pointer-events: none; z-index: 10;
+}
+
+nav {
+  padding: 2rem 5rem; display: flex; justify-content: space-between; align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo { font-family: 'Archivo', sans-serif; font-size: 1.5rem; font-weight: 900; font-style: italic; letter-spacing: -1px; }
+.logo span { color: var(--accent); }
+
+.hero { padding: 10rem 5rem; max-width: 1200px; margin: 0 auto; }
+.hero-tag { font-family: 'JetBrains Mono', monospace; color: var(--accent); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 2rem; display: block; }
+h1 { font-family: 'Archivo', sans-serif; font-size: 6rem; font-weight: 900; font-style: italic; line-height: 0.85; text-transform: uppercase; margin-bottom: 2rem; }
+
+.btn { 
+  display: inline-block; padding: 1.2rem 3rem; background: var(--accent); color: white; 
+  text-decoration: none; font-weight: 900; font-style: italic; text-transform: uppercase;
+  transition: 0.2s; border-radius: 2px;
+}
+.btn:hover { transform: skewX(-5deg) scale(1.05); box-shadow: 0 0 30px rgba(255, 92, 0, 0.3); }
+
+.product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.product-card { background: var(--bg); padding: 3rem; position: relative; transition: 0.3s; }
+.product-card:hover { background: var(--surface); }
+.product-card img { width: 100%; aspect-ratio: 1; background: #1a1a1a; margin-bottom: 2rem; border-radius: 4px; }
+.price { font-family: 'JetBrains Mono', monospace; color: var(--accent); font-size: 1.2rem; font-weight: 700; margin-top: 1rem; display: block; }
+
+@media (max-width: 768px) {
+  nav, .hero { padding: 2rem; }
+  h1 { font-size: 3.5rem; }
+  .product-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">KINETIK<span>SUPPLY</span></div>
+  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted);">EST. 2026 // KATHU HQ</div>
+</nav>
+
+<div class="hero">
+  <span class="hero-tag">High-Performance Hardware</span>
+  <h1>GEAR FOR THE<br>FAST<span>EST.</span></h1>
+  <p style="color: var(--muted); max-width: 500px; margin: 2rem 0 3rem; font-size: 1.1rem;">Curation of elite tech peripherals designed to eliminate friction and maximize output. </p>
+  <a href="#shop" class="btn">Browse Arsenal</a>
+</div>
+
+<section id="shop" class="product-grid">
+  <div class="product-card">
+    <div style="height: 200px; background: #151515; margin-bottom: 1.5rem;"></div>
+    <h3 style="text-transform: uppercase; font-style: italic;">The Kinetic-X Keyboard</h3>
+    <p style="color: var(--muted); font-size: 0.8rem; margin-top: 0.5rem;">Low-profile mechanical switches for sub-10ms response.</p>
+    <span class="price">R2,450.00</span>
+  </div>
+  <div class="product-card">
+    <div style="height: 200px; background: #151515; margin-bottom: 1.5rem;"></div>
+    <h3 style="text-transform: uppercase; font-style: italic;">Neural-Link Screen Bar</h3>
+    <p style="color: var(--muted); font-size: 0.8rem; margin-top: 0.5rem;">Auto-dimming 5000K light to maintain focus after hours.</p>
+    <span class="price">R850.00</span>
+  </div>
+  <div class="product-card">
+    <div style="height: 200px; background: #151515; margin-bottom: 1.5rem;"></div>
+    <h3 style="text-transform: uppercase; font-style: italic;">Vector Desk Mat</h3>
+    <p style="color: var(--muted); font-size: 0.8rem; margin-top: 0.5rem;">Hand-pressed felt. Anti-slip. Precision tracking.</p>
+    <span class="price">R550.00</span>
+  </div>
+</section>
+
+</body>
+</html>
